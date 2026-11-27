@@ -63,14 +63,14 @@
     {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CatalogoGeneral.cs3",
         "status": 1,
-        "version": 1,
+        "version": 3,
         "name": "CatalogoGeneral",
         "internalName": "CatalogoGeneral",
         "authors": [
             "redblacker8"
         ],
         "description": "Catálogo general de TMDB en español: tendencias, populares, estrenos y géneros. Delega reproducción a otros proveedores instalados.",
-        "fileSize": 42332,
+        "fileSize": 67271,
         "repositoryUrl": "https://github.com/redblacker8/storm-ext",
         "language": "mx",
         "tvTypes": [
@@ -79,19 +79,19 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.themoviedb.org&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-463d781727c4095d83fa59fceacc948197edb7be87aa5e66e4738af835e073fb"
+        "fileHash": "sha256-3cc6772d7d611d3096c538b96c6cf826bbbd4c55609ca16d17ff2df88bffde86"
     },
     {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CatalogoHboMax.cs3",
         "status": 1,
-        "version": 1,
+        "version": 3,
         "name": "CatalogoHboMax",
         "internalName": "CatalogoHboMax",
         "authors": [
             "redblacker8"
         ],
         "description": "Catálogo HBO Max México/LATAM en español: popular, mejor calificada, estrenos y géneros. No aloja fuentes: busca contenido con la lupa del detalle.",
-        "fileSize": 42381,
+        "fileSize": 67896,
         "repositoryUrl": "https://github.com/redblacker8/storm-ext",
         "language": "mx",
         "tvTypes": [
@@ -100,19 +100,19 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.max.com&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-0ff1876bb7c4e33e8c90706e22c6e41c90499ae67e2089c00f0c4e0d0adf268e"
+        "fileHash": "sha256-53286154d37717dce84ec55e738ee4fb27a2c2e7a531a2e4ac3fb341e5c58996"
     },
     {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CatalogoInfantil.cs3",
         "status": 1,
-        "version": 5,
+        "version": 8,
         "name": "CatalogoInfantil",
         "internalName": "CatalogoInfantil",
         "authors": [
             "redblacker8"
         ],
-        "description": "Catálogo infantil y familiar clasificación AA: recomendaciones, estrenos, tendencias y géneros. No aloja fuentes: busca contenido con la lupa del detalle.",
-        "fileSize": 42955,
+        "description": "Catálogo infantil y familiar clasificación AA: tendencias, películas, series, animación y aventura. No aloja fuentes: busca contenido con la lupa del detalle.",
+        "fileSize": 65518,
         "repositoryUrl": "https://github.com/redblacker8/storm-ext",
         "language": "mx",
         "tvTypes": [
@@ -121,19 +121,19 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.themoviedb.org&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-2eba19b0ac13aba4ebef540b6dc03504913f3dbf23363d1aec3471c83bb8e183"
+        "fileHash": "sha256-aefb7b2e7770387237b2834b94484e89ca51e5e09ce42c1c88204880579b77b8"
     },
     {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CatalogoNetflix.cs3",
         "status": 1,
-        "version": 5,
+        "version": 7,
         "name": "CatalogoNetflix",
         "internalName": "CatalogoNetflix",
         "authors": [
             "redblacker8"
         ],
         "description": "Catálogo Netflix México/LATAM en español: popular, mejor calificada, estrenos y géneros. No aloja fuentes: busca contenido con la lupa del detalle.",
-        "fileSize": 46792,
+        "fileSize": 73542,
         "repositoryUrl": "https://github.com/redblacker8/storm-ext",
         "language": "mx",
         "tvTypes": [
@@ -142,7 +142,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.netflix.com&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-3d8e4a600b87aa33cada719f5ed4bc23d99d8f09bf013321cc8c7fab4170a92e"
+        "fileHash": "sha256-f4f9652b7db7915de64e60513a3e6b6a6bf0cfb758e12db215f583ce5d7603f0"
     },
     {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/CinecalidadProvider.cs3",
@@ -194,7 +194,7 @@
             "Stormunblessed"
         ],
         "description": "La clasica pagina de peliculas y series.",
-        "fileSize": 26602,
+        "fileSize": 26773,
         "repositoryUrl": "https://github.com/redblacker8/storm-ext",
         "language": "mx",
         "tvTypes": [
@@ -203,7 +203,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=cuevana3.me&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-3b3c01ac4d04e34b7beed5969c1d6ad964b9bc957c3f892b9094d373974f17fc"
+        "fileHash": "sha256-816c2e996715d2cb0918938acfbf3bee7105458c9e9ffe4febd7e7cbdb6fc73a"
     },
     {
         "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/DocumaniaTVProvider.cs3",
@@ -624,7 +624,7 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
         "status": 1,
-        "version": 715,
+        "version": 716,
         "name": "StreamPlay",
         "internalName": "StreamPlay",
         "authors": [
@@ -632,7 +632,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2236985,
+        "fileSize": 2249753,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -645,7 +645,7 @@
         ],
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-94d7ec68ed45cf3527fb71d92460047cd3d1d5de8c92aa912122f7ed1117e332"
+        "fileHash": "sha256-ac61b539dba8a52f2fc663d91e0af41e5a25b018d03cfed754ecaeb7ad9a729e"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
