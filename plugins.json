@@ -603,14 +603,14 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/YTS.cs3",
         "status": 1,
-        "version": 12,
+        "version": 13,
         "name": "YTS",
         "internalName": "YTS",
         "authors": [
             "Phisher98"
         ],
         "description": "YTS Movies 4K Support (Torrent)",
-        "fileSize": 103462,
+        "fileSize": 174995,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -619,12 +619,12 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/yts.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b13c76351f27b500349d3c90f11ffe45b7c61a96b1427aca67292cd6f927a7b0"
+        "fileHash": "sha256-5e61d45dd260471e9ae48655f5df368dde6b2dcce55d8d3b521d673c7a5ad695"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
         "status": 1,
-        "version": 741,
+        "version": 743,
         "name": "StreamPlay",
         "internalName": "StreamPlay",
         "authors": [
@@ -632,7 +632,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2485045,
+        "fileSize": 2543512,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -645,19 +645,19 @@
         ],
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-b329b5ba730c137b1894b0156520ac6a4d8776eea3ccd2e1422a6ccb4d0cc47b"
+        "fileHash": "sha256-0fe278bd11a5d2acf2d374d2f7fa8d884bdf3d83fb081dc7118c21536668f967"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
         "status": 1,
-        "version": 27,
+        "version": 28,
         "name": "AllMovieLandProvider",
         "internalName": "AllMovieLandProvider",
         "authors": [
             "Phisher98"
         ],
         "description": "Indian MultiLanguage Provider (Mostly Hindi)",
-        "fileSize": 144048,
+        "fileSize": 215042,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "hi",
         "tvTypes": [
@@ -667,19 +667,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/AllMovieLandProvider/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-d69315b673d3bf6f478f41abb2b80aa21a90f0248f71563922c8e2e4def39da0"
+        "fileHash": "sha256-4a9e42bda55748f36af8e3183521fafd2f49b295e43acda28bb8edd28ff19172"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Cinemacity.cs3",
         "status": 1,
-        "version": 36,
+        "version": 37,
         "name": "Cinemacity",
         "internalName": "Cinemacity",
         "authors": [
             "Phisher98"
         ],
         "description": "Watch Movies & TvSeries (Multi-Lang/Audio)",
-        "fileSize": 228577,
+        "fileSize": 298260,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -688,7 +688,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=cinemacity.cc&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-75b3e2cbdf8d42fecd43326085f58e79bba3c3795ea91b6887ff0f41f7eb5b15"
+        "fileHash": "sha256-9a7fdffefda56b71d09abcb889922d86aca4282432b290004ac8621ddfa369a2"
     },
     {
         "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Flixlatam.cs3",
