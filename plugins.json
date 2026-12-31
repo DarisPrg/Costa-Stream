@@ -628,7 +628,7 @@
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
         "status": 1,
-        "version": 783,
+        "version": 785,
         "name": "StreamPlay",
         "internalName": "StreamPlay",
         "authors": [
@@ -636,7 +636,7 @@
             "Hexated"
         ],
         "description": "#1 best extension based on MultiAPI",
-        "fileSize": 2708285,
+        "fileSize": 2719038,
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
         "language": "en",
         "tvTypes": [
@@ -649,7 +649,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
         "apiVersion": 1,
-        "fileHash": "sha256-a750a8dd52066d92ce1ecdaeeacc4464287fe6dc2169835505fb1b04c2fcbab8"
+        "fileHash": "sha256-0891666a8f5b813a4a082c3996204aab84908dc4786d125338673d4cdab1ee0b"
     },
     {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
